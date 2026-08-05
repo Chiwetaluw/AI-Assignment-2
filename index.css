@@ -2,10 +2,10 @@
    CSS VARIABLES
    ============================================ */
 :root {
-    --primary-purple: #0e0915;
-    --accent-purple: #2c1f40;
-    --text-light: #F3E5F5;
-    --bg-light: #E1BEE7;
+    --primary-color: #0e1121;
+    --accent-color: #0b102d;
+    --text-light: #ffffff;
+    --bg-light: #f6e128;
     --transition-speed: 0.3s;
 }
 
@@ -23,8 +23,8 @@ html {
 }
 
 body {
-    font-family:Arial, Helvetica, sans-serif;
-    background-color: var(--bg-dark);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: var(--primary-color);
     color: var(--text-light);
     line-height: 1.6;
     display: flex;
@@ -39,8 +39,9 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: var(--primary-purple);
+    background-color: var(--primary-color);
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+    border-bottom: rgb(173, 157, 7, 0.3) 1px solid;
 }
 
 nav {
@@ -54,11 +55,8 @@ nav {
 }
 
 .logo {
-    font-size: 1.5rem;
-    font-weight: 800;
+    font-weight: 500;
     color: var(--text-light);
-    text-decoration: none;
-    letter-spacing: 1px;
     transition: color var(--transition-speed) ease;
 }
 
@@ -70,8 +68,8 @@ nav {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 30px;
-    height: 21px;
+    width: 20px;
+    height: 15px;
     cursor: pointer;
     background: none;
     border: none;
@@ -91,18 +89,13 @@ nav {
     top: 100%;
     left: 0;
     width: 100%;
-    background-color: var(--primary-purple);
+    background-color: var(--primary-color);
     display: flex;
     flex-direction: column;
     align-items: center;
     max-height: 0;
     overflow: hidden;
     transition: max-height var(--transition-speed) ease-out;
-}
-
-.nav-links.active {
-    max-height: 300px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .nav-links li {
@@ -116,76 +109,36 @@ nav {
     padding: 1.2rem;
     text-decoration: none;
     color: var(--text-light);
-    font-weight: 600;
-    font-size: 1.1rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
     position: relative;
     transition: all var(--transition-speed) ease;
-}
-
-.nav-links a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 3px;
-    bottom: 0.5rem;
-    left: 50%;
-    background-color: var(--accent-purple);
-    transition: all var(--transition-speed) ease;
-    transform: translateX(-50%);
-    border-radius: 2px;
 }
 
 .nav-links a:hover {
     color: var(--bg-light);
     background-color: rgba(255, 255, 255, 0.05);
-}
-
-.nav-links a:hover::after {
-    width: 50%;
+    padding: 0.5rem;
+    border-radius: 1.5rem;
 }
 
 
 /* ============================================
    HERO SECTION
    ============================================ */
+
 .hero {
-    min-height: 50vh;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--accent-purple);
-    padding: 2rem 1.5rem;
-    position: relative;
-    overflow: hidden;
-}
-
-.hero::before {
-    content: '';
-    position: absolute;
-    top: -50%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 70%);
-    pointer-events: none;
-}
-
-.hero-container {
-    display: flex;
-    flex-direction: column;
     align-items: center;
     text-align: center;
-    max-width: 1000px;
     width: 100%;
     gap: 2rem;
     position: relative;
     z-index: 1;
-}
-
-.hero-image-wrapper {
-    position: relative;
+    padding: 2rem;
+    background-image: linear-gradient(rgba(11, 30, 89, 0.9), rgba(19, 34, 72, 0.8)),
+    url(https://avatars.githubusercontent.com/u/232589867?v=4);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 
 .hero-image {
@@ -194,62 +147,40 @@ nav {
     object-fit: cover;
     border-radius: 50%;
     border: 4px solid var(--bg-text);
-    box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
-    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+    box-shadow: 0 0 10px rgba(162, 155, 30, 0.3);
+    transition: transform var(--transition-speed) ease,
 }
 
 .hero-image:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 50px rgba(139, 92, 246, 0.5);
+    transform: scale(1.02);
+    box-shadow: 0 0 12px rgba(187, 199, 24, 0.318);
 }
 
-.hero-content {
+.herotext {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1rem;
+    justify-content: center;
+    padding-top: 2rem;
 }
 
-.hero-title {
-    font-size: 2.5rem;
-    font-weight: 800;
+.herotext h1 {
+    font-weight: 600;
     color: var(--primary-purple);
     line-height: 1.2;
 }
 
-.highlight {
-    color: var(--text-light);
-}
-
-.hero-role {
-    font-size: 1.2rem;
+.herotext p {
     color: var(--bg-light);
     font-weight: 500;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
-.hero-quote {
-    font-size: 1.1rem;
+.herotext blockquote {
     font-style: italic;
     color: var(--text-light);
-    max-width: 500px;
-    line-height: 1.8;
     position: relative;
-    padding: 1.5rem;
-    margin: 0.5rem 0;
-}
-
-.hero-quote::before {
-    content: '"';
-    position: absolute;
-    top: -10px;
-    left: 0;
-    font-size: 4rem;
-    color: var(--accent-purple);
-    opacity: 0.3;
-    font-family: Georgia, serif;
-    line-height: 1;
 }
 
 .resume-btn {
@@ -258,7 +189,7 @@ nav {
     gap: 0.5rem;
     margin-top: 1rem;
     padding: 0.9rem 2rem;
-    background-color: var(--primary-purple);
+    background-color: var(--accent-color);
     color: var(--text-light);
     text-decoration: none;
     font-weight: 600;
@@ -272,7 +203,7 @@ nav {
     background-color: transparent;
     color: var(--text-light);
     transform: translateY(-2px);
-    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.2);
+    box-shadow: 0 5px 10px rgba(139, 92, 246, 0.2);
 }
 
 .resume-btn svg {
@@ -283,41 +214,58 @@ nav {
     transform: translateY(2px);
 }
 
+
+/* Container to hide overflow and enable snapping */
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 2rem;
+  scrollbar-width: thin;
+  padding: 2rem;
+  padding-bottom: 8px; /* Room for scrollbar */
+}
+
+/* Individual slide styling */
+.slide {
+  flex: 0 0 auto; /* Prevents slides from shrinking */
+  scroll-snap-align: center; /* Snaps slide to center of container */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Make videos responsive inside the slides */
+.slide video {
+  display: block;
+  object-fit: cover;
+}
+
+
+
+
+
 /* ============================================
    ABOUT ME SECTION
    ============================================ */
 .about {
     background-color: var(--primary-purple);
-    padding: 5rem 1.5rem;
+    padding: 2rem;
     display: flex;
     justify-content: center;
-    align-items: flex-start;
-    overflow-y:scroll;
-}
-
-.about-container {
-    max-width: 900px;
-    width: 100%;
-}
-
-.about-header {
-    text-align: center;
-    margin-bottom: 3rem;
+    align-items: center;
 }
 
 .section-title {
-    font-size: 2.5rem;
     font-weight: 800;
-    color: var(--accent-purple);
-    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    color: var(--bg-light);
+    text-align: center;
 }
 
-.title-underline {
-    width: 60px;
-    height: 4px;
-    background-color: var(--accent-purple);
-    margin: 0 auto;
-    border-radius: 2px;
+.about-container {
+    width: 100%;
 }
 
 .about-content {
@@ -337,17 +285,6 @@ nav {
 
 .about-intro p:last-child {
     margin-bottom: 0;
-}
-
-.about-expanded {
-    max-height: 0;
-    transition: max-height 0.6s ease, opacity 0.4s ease;
-    color: #d1d5db;
-}
-
-.about-expanded.active {
-    max-height: 2000px;
-    opacity: 1;
 }
 
 .about-block {
@@ -370,15 +307,16 @@ nav {
     font-size: 1.2rem;
 }
 
-.about-block p {
+.skills {
+    padding: 3rem;
+    background-color: var(--accent-color);
+}
+
+.skills p {
     font-size: 1rem;
     color: #d1d5db;
     line-height: 1.8;
     margin-bottom: 1rem;
-}
-
-.about-block p:last-child {
-    margin-bottom: 0;
 }
 
 .skills-grid {
@@ -409,7 +347,7 @@ nav {
 
 .skill-fill {
     height: 100%;
-    background-color: var(--text-light);
+    background-color: var(--bg-light);
     border-radius: 10px;
     transition: width 1s ease;
 }
@@ -420,16 +358,15 @@ nav {
    PROJECTS SECTION
    ============================================ */
 .projects {
-    min-height: 100vh;
-    background-color: var(--bg-light);
+    background-color: var(--primary-color);
     padding: 5rem 1.5rem;
     display: flex;
     justify-content: center;
     align-items: flex-start;
+    flex-wrap: wrap;
 }
 
 .projects-container {
-    max-width: 1200px;
     width: 100%;
 }
 
@@ -452,7 +389,7 @@ nav {
 }
 
 .project-card {
-    background-color: var(--primary-purple);
+    background-color: var(--accent-color);
     border-radius: 16px;
     padding: 2rem;
     border: 1px solid rgba(139, 92, 246, 0.1);
@@ -461,13 +398,20 @@ nav {
     overflow: hidden;
 }
 
+.project-card img {
+    display: inline-block;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+    height: 30%;
+}
+
 .project-card::before {
     content: '';
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    height: 4px;
     background-color: var(--bg-light);
     transform: scaleX(0);
     transform-origin: left;
@@ -484,16 +428,6 @@ nav {
     transform: scaleX(1);
 }
 
-.project-icon {
-    width: 60px;
-    height: 60px;
-    background-color: var(--bg-dark);
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 1.5rem;
-}
 
 .icon-symbol {
     font-size: 1.8rem;
@@ -506,6 +440,7 @@ nav {
     font-weight: 700;
     color: var(--text-light);
     margin-bottom: 1rem;
+    text-align: center;
 }
 
 .project-summary {
@@ -532,6 +467,16 @@ nav {
     gap: 0.5rem;
 }
 
+.project-tags a {
+    text-decoration: none;
+    color: var(--text-light);
+}
+
+.project-tags a:hover {
+    color: var(--accent-color);
+}
+
+
 .tag {
     padding: 0.4rem 0.9rem;
     background-color: var(--accent-purple);
@@ -544,38 +489,21 @@ nav {
 }
 
 .tag:hover {
-    background-color: var(--text-light);
-    color: var(--accent-purple);
+    background-color: var(--bg-light);
 }
 
 /* ============================================
    CONTACT ME SECTION
    ============================================ */
 .contact {
-    flex: 1;
     background-color: var(--primary-purple);
-    padding: 5rem 1.5rem;
     display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: center;
+    flex-direction: column;
+    margin: 2rem;
 }
 
-.contact-container {
-    max-width: 1000px;
-    width: 100%;
-}
-
-.contact-header {
-    text-align: center;
-    margin-bottom: 3.5rem;
-}
-
-.contact-subtitle {
-    font-size: 1.1rem;
-    color: var(--bg-light);
-    margin-top: 1rem;
-    font-weight: 400;
-}
 
 .contact-content {
     display: grid;
@@ -588,10 +516,10 @@ nav {
 }
 
 .contact-heading {
-    font-size: 1.8rem;
+    font-size: 1rem;
     font-weight: 700;
     color: var(--bg-light);
-    margin-bottom: 1.5rem;
+    margin: 1rem;
 }
 
 .contact-text {
@@ -742,8 +670,7 @@ nav {
    ============================================ */
 .footer {
     background-color: var(--primary-purple);
-    padding: 3rem 1.5rem 1.5rem;
-    margin-top: auto;
+    padding: 2rem;
     border-top: 1px solid rgba(139, 92, 246, 0.2);
 }
 
@@ -777,7 +704,6 @@ nav {
     font-size: 0.95rem;
     color: rgba(255, 255, 255, 0.7);
     margin-top: 0.3rem;
-    font-weight: 400;
 }
 
 .footer-links {
@@ -796,24 +722,11 @@ nav {
     position: relative;
 }
 
-.footer-links a::after {
-    content: '';
-    position: absolute;
-    bottom: -4px;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background-color: var(--accent-purple);
-    transition: width var(--transition-speed) ease;
-}
 
 .footer-links a:hover {
     color: var(--bg-light);
 }
 
-.footer-links a:hover::after {
-    width: 100%;
-}
 
 .footer-social {
     display: flex;
@@ -852,7 +765,6 @@ nav {
 }
 
 .footer-credit {
-    font-size: 0.85rem;
     color: rgba(255, 255, 255, 0.5);
     font-style: italic;
 }
@@ -888,27 +800,26 @@ nav {
         font-size: 1rem;
     }
     
-    .hero-container {
+    .hero {
         flex-direction: row;
         text-align: left;
         gap: 4rem;
     }
 
-    .hero-content {
+    .herotext {
         align-items: flex-start;
     }
 
-    .hero-title {
-        font-size: 3.5rem;
+    .herotext h1 {
+        font-size: 2rem;
     }
 
-    .hero-role {
+    .herotext p {
         font-size: 1.4rem;
     }
 
-    .hero-quote {
+    .herotext blockquote {
         font-size: 1.2rem;
-        padding: 1.5rem 2rem;
     }
 
     .hero-image {
@@ -1015,7 +926,7 @@ nav {
 
 @media (min-width: 1024px) {
     .hero-title {
-        font-size: 4rem;
+        font-size: 2rem;
     }
 
     .hero-image {

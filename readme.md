@@ -1,29 +1,191 @@
-<!-- Menu Bar and Header -->
+<!-- INTRODUCTION -->
 
-Hi Kimi, I am Ogbonna Wilson Chiwetalu a front end engineer that wants to vibe code on my personal portfolio website.
+The Chiwetalu Portfolio Website is a responsive personal website developed to showcase the professional profile, technical skills, projects, achievements, and contact information of Ogbonna Wilson Chiwetalu, a Front End Engineer.
 
-I want it to be a single page portfolio website with these as menu bar:
-Home, About me, Projects and contact Me
+The portfolio serves as a digital résumé while demonstrating practical frontend development skills through clean HTML5 semantic structure and responsive design.
 
-Make the header that will carry the menu to be a good purple shade color and a wonderful hover effect.
+The portfolio is intended for:
+Recruiters
+Employers
+Clients
+Collaborators
+Technology enthusiasts
 
-Let my name (Chiwetalu) be the logo. Build this using html and css and keep a consistent record because i will be prompting in my hero page and the rest after this one.
+<!-- SYSTEM ARCHITECTURE -->
+--------------------------------------------------
 
-Make it responsive, mobile first then tablet and large screen and it should be sticky
+Logo (Chiwetalu)            Navigation Menu 
+                            Home
+                            About Me
+                            Projects
+                            Contact Me
 
-<!-- Hero Section -->
-On the hero section, let me picture be there with a good quote from me saying "I live by creating, better to put your trust on a guitar than human"
-Create an ATS-Compliant Resume / CV and link it to the hero section.
+--------------------------------------------------
 
-<!-- About Me -->
-On the about me section, give a detailed note with read more link which will open up the remaining note on my kind of person, skills, hubby and aspirations.
+Profile Image      Introduction
 
-<!-- Project Section -->
-Include these projects; HTMl, CSS, Tailwind, Git and Github, Tokenization. Each program should have its own card box.
-Each card box should show a high level summary of what the project set out to solve.
+                   Name
 
-<!-- Contact Me -->
-Put out all my social media links on the contact me section such as instagram, linkedIn, youtube, facebook.
+                   Job Title
 
-<!-- Footer -->
-Give me a very good and beautiful footer and should be sticky
+                   Tagline
+
+                   Resume Button
+
+--------------------------------------------------
+
+├── Video Carousel
+
+│
+├── Carousel Container
+│
+├── Slide 1
+│      └── JetNexa Video
+│
+├── Slide 2
+│      └── Tailwind CSS Video
+│
+├── Slide 3
+│      └── ChildrenSmart Video
+│
+├── Slide 4
+│      └── FitBetter Video
+│
+├── Slide 5
+│      └── Portfolio Video
+│
+└── Slide 6
+       └── MamaPutOnline Video
+--------------------------------------------------
+
+│
+├── About Section
+│	│
+├── About Container
+│
+├── Section Title
+│      └── About Me
+│
+└── About Content
+       │
+       ├── Introduction
+       │      ├── Biography
+       │      └── Career Philosophy
+       │
+       └── About Block
+              │
+              ├── Hobbies Title
+              ├── Hobby Image
+              ├── Music Description
+              └── Other Hobbies
+                     ├── Reading
+                     ├── Open Source
+                     ├── Chess
+                     └── Walking
+
+--------------------------------------------------
+
+├── Skills Section
+│
+├── Skills Title
+│
+└── Skills Grid
+       │
+       ├── HTML & CSS
+       ├── JavaScript
+       ├── React
+       ├── TypeScript
+       ├── Tailwind CSS
+       ├── Git & GitHub
+       ├── Responsive Design
+       └── UI/UX Principles
+	Skill Item
+│
+├── Skill Name
+│
+└── Progress Bar
+       └── Skill Percentage
+--------------------------------------------------
+
+│
+├── Projects Section
+Projects Section
+│
+├── Projects Container
+│
+├── Projects Header
+│      ├── Title
+│      ├── Underline
+│      └── Subtitle
+│
+└── Projects Grid
+       │
+       ├── Project Card-JetNexa
+       ├── Project Card-FitBetter
+       ├── Project Card- Mama Put Online
+       ├── Project Card-Leopard Story Book
+       ├── Project Card-Tokenization & Lemmatization
+       ├── Project Card-Beyond Sides eBook
+       └── Project Card-Mega Chicken Brand Analysis
+│
+├── Project Title
+├── Project Image
+├── Problem / Summary
+├── Solution
+└── Technology Tags
+
+--------------------------------------------------
+│
+├── Contact Section
+│
+├── Contact Header
+│      ├── Title
+│      └── Description
+│
+└── Contact Content
+       │
+       ├── Contact Information
+       │      ├── Heading
+       │      ├── Description
+       │      └── Email
+       │
+       └── Social Links
+              │
+              ├── Instagram
+              ├── LinkedIn
+              ├── YouTube
+              └── Facebook
+Social Card
+│
+├── Social Icon
+│
+└── Social Details
+       ├── Platform Name
+       └── Username
+
+--------------------------------------------------
+│
+└── Footer
+│
+├── Footer Container
+│
+├── Footer Brand
+│      ├── Logo
+│      └── Tagline
+│
+├── Footer Navigation
+│      ├── Home
+│      ├── About
+│      ├── Projects
+│      └── Contact
+│
+├── Footer Social Icons
+│      ├── Instagram
+│      ├── LinkedIn
+│      ├── YouTube
+│      └── Facebook
+│
+└── Footer Bottom
+       ├── Copyright
+       └── Footer Credit
+# MyPortfolio

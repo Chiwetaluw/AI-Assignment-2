@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chiwetalu | Portfolio</title>
-    <link rel="stylesheet" href="./kimiafter.css">
+    <link rel="stylesheet" href="/index.css">
 </head>
 <body>
 
     <header>
         <nav>
-            <a href="#home" class="logo">Chiwetalu</a>
+            <p class="logo">Chiwetalu</p>
             
             <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation">
                 <span class="bar"></span>
@@ -30,17 +30,20 @@
     <!-- ============================================
          HERO SECTION
          ============================================ -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-image-wrapper">
-                <img src="https://scontent.fabb1-2.fna.fbcdn.net/v/t39.30808-6/623357515_122117222649090528_5153412366659246256_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx828x1474&ctp=s828x1474&_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEiVQAQRt7yE-RWWWNaofJR00OKKlRj0h7TQ4oqVGPSHmMP5l2hqVLqQFxrMflmbE_6VTA3LY2Vr8t6PqLOSY5A&_nc_ohc=hfL6cLoMqQkQ7kNvwEVCGD1&_nc_oc=AdpOuYLAsPli674L0xX_A9ZkHMiqvBsB5_o-hyHz5aJB1BPA82vK5ab3Lrz5l__OdsI&_nc_zt=23&_nc_ht=scontent.fabb1-2.fna&_nc_gid=WhfQLtqHMAqLn_NCNPMHqA&_nc_ss=7b2a8&oh=00_AQD0box2-DTE4VhU8JOF4x5ciiJkfh5gArUTxNP51wm16A&oe=6A517380" alt="Ogbonna Wilson Chiwetalu" class="hero-image">
+    <section id="home">
+        <div class="hero">
+            <div>
+                <img src="https://avatars.githubusercontent.com/u/232589867?v=4" alt="Ogbonna Wilson Chiwetalu" class="hero-image">
             </div>
-            <div class="hero-content">
-                <h1 class="hero-title">Hi, I'm <span class="highlight">Chiwetalu</span></h1>
-                <p class="hero-role">Front End Engineer</p>
-                <blockquote class="hero-quote">
-                    "I live by creating. It is better to put your trust on a guitar than human"
-                </blockquote>
+            <div>
+                <div class="herotext">
+                    <h1>Hi, I'm Wilson Chiwetalu</h1>
+                    <p>Front End Engineer</p>
+                    <blockquote>
+                        I live by creating
+                    </blockquote>
+                </div>
+
                 <a href="https://drive.google.com/file/d/1ClNHBw9RJ8LmE4z9hlDoaNcibxhqiowf/view?usp=sharing" target="_blank" download class="resume-btn">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -54,13 +57,53 @@
     </section>
 
     <!-- ============================================
+         CAROUSEL SECTION
+         ============================================ -->
+    <section>
+        <div class="carousel">
+                <div class="slide">
+                    <video autoplay muted loop width="500px" height="315px"
+                    src="/Videos/JetNexa Video Card.mp4">
+                    </video>
+                </div>
+
+                <div class="slide">
+                    <video autoplay muted loop width="500px" height="315px"
+                    src="/Videos/Tailwind Project Video Card.mp4">
+                    </video>
+                </div>
+
+                <div class="slide">
+                    <video autoplay muted loop width="500px" height="315px"
+                    src="/Videos/Childrensmart Video Card.mp4">
+                    </video>
+                </div>
+
+                <div class="slide">
+                    <video autoplay muted loop width="500px" height="315px"
+                    src="/Videos/FitBetter Video Card.mp4">
+                    </video>
+                </div>
+                <div class="slide">
+                    <video autoplay muted loop width="500px" height="315px"
+                    src="/Videos/Video Card on Portfolio.mp4">
+                    </video>
+                </div>
+                <div class="slide">
+                    <video autoplay muted loop width="500px" height="315px"
+                    src="/Videos/MamaPutOnline Video Card.mp4">
+                    </video>
+                </div>
+        </div>
+    </section>
+
+    <!-- ============================================
          ABOUT ME SECTION
          ============================================ -->
     <section id="about" class="about">
         <div class="about-container">
-            <div class="about-header">
-                <h2 class="section-title">About <span class="highlight">Me</span></h2>
-                <div class="title-underline"></div>
+            <div>
+                <h2 class="section-title">About Me</h2>
             </div>
 
             <div class="about-content">
@@ -76,71 +119,12 @@
                     </p>
                 </div>
 
-                <div class="about-expanded" id="about-expanded">
-                    
                     <div class="about-block">
                         <h3 class="about-block-title">
-                            <span class="block-icon">&#9733;</span> The Kind of Person I Am
+                            My Hobbies
                         </h3>
-                        <p>
-                            I am someone who finds peace in the process. I believe that the journey matters just as much 
-                            as the destination. Patience, curiosity, and resilience are the pillars that hold me up. 
-                            I am deeply introspective — I learn as much from my failures as I do from my wins.
-                        </p>
-                        <p>
-                            I value authenticity over perfection. I don't pretend to know everything, but I promise 
-                            to figure it out. I am the teammate who stays late to debug, the friend who listens without 
-                            interrupting, and the creator who never stops iterating.
-                        </p>
-                    </div>
-
-                    <div class="about-block">
-                        <h3 class="about-block-title">
-                            <span class="block-icon">&#9874;</span> My Skills
-                        </h3>
-                        <div class="skills-grid">
-                            <div class="skill-item">
-                                <span class="skill-name">HTML5 & CSS3</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span class="skill-name">JavaScript (ES6+)</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span class="skill-name">React.js</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span class="skill-name">TypeScript</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span class="skill-name">Tailwind CSS</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span class="skill-name">Git & GitHub</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 82%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span class="skill-name">Responsive Design</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span class="skill-name">UI/UX Principles</span>
-                                <div class="skill-bar"><div class="skill-fill" style="width: 78%"></div></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="about-block">
-                        <h3 class="about-block-title">
-                            <span class="block-icon">&#9835;</span> My Hobbies
-                        </h3>
-e
                         <div>
-                        <img src="https://scontent.fabb1-1.fna.fbcdn.net/v/t39.30808-6/633537636_122118801147090528_7266171670498402487_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG274Y7z8NK8551yJoKleo5CP0TLI0tlqQI_RMsjS2WpL8jP9Pvp80jpWSHOQPDrcr4OqXENuQ5I42lHL7yFDG_&_nc_ohc=NNSREBmUJ8gQ7kNvwECNwoo&_nc_oc=Adqs_J4UusrHr5SDHe9uG_PAXKgr77Gcl5KGa2Bkyq_hCDs3LnkaaOWBpu20R8nHLVY&_nc_zt=23&_nc_ht=scontent.fabb1-1.fna&_nc_gid=sLqs1X_C9C4efe464NBa0A&_nc_ss=7b2a8&oh=00_AQAPp4gucHJBnRpzYH4xQXezvwB1ILlI19SPo5NwBfUNLw&oe=6A518179" class="hero-image">
+                        <img src="https://scontent.flos5-2.fna.fbcdn.net/v/t39.30808-6/601890824_122112052989090528_6375658394872922751_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeENhm_HgMbDOKsJ9PseUn95kz_DExvEhVmTP8MTG8SFWUfOqkDiC_Jnr3Cz9dnaPFwNJIFt3g7bbe3nn0jwAZHi&_nc_ohc=Z-ZSAMk-zGMQ7kNvwGn8M6q&_nc_oc=Ado2XiTPIrlsD4BhPhQ8oxyFT5wEYBqnayEH0uoU7naurOBN2g43Ir0XRv3jJR4ysok&_nc_zt=23&_nc_ht=scontent.flos5-2.fna&_nc_gid=im7CLwnR3VtSqZgPugO7yg&_nc_ss=7b2a8&oh=00_AQBIhog7EaU7iBjOYvm565rRTi4ZFQhMHGNMrfL2hEIFmg&oe=6A6E5453" class="hero-image">
                         </div>
 
                         <p>
@@ -154,27 +138,52 @@ e
                             they are fuel for the soul.
                         </p>
                     </div>
-
-                    <div class="about-block">
-                        <h3 class="about-block-title">
-                            <span class="block-icon">&#9733;</span> My Aspirations
-                        </h3>
-                        <p>
-                            I aspire to build products that matter. Not just products that look good, but products that 
-                            solve real problems for real people. I want to be part of a team that pushes boundaries, 
-                            challenges norms, and leaves the web better than we found it.
-                        </p>
-                        <p>
-                            Long term, I dream of mentoring young developers from underrepresented communities, 
-                            contributing to open-source at scale, and someday leading a product that millions of people 
-                            rely on daily. The goal isn't fame — it's impact.
-                        </p>
-                    </div>
-
                 </div>
 
             </div>
         </div>
+    </section>
+
+    <section>
+        <div class="skills">
+                        <h3 class="section-title">
+                             My Skills
+                        </h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">HTML5 & CSS3</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 99%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 40%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">React.js</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 15%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">TypeScript</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 15%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Tailwind CSS</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Git & GitHub</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 82%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Responsive Design</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 100%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">UI/UX Principles</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 100%"></div></div>
+                            </div>
+                        </div>
+                    </div>
     </section>
 
     <!-- ============================================
@@ -183,7 +192,7 @@ e
     <section id="projects" class="projects">
         <div class="projects-container">
             <div class="projects-header">
-                <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+                <h2 class="section-title">My Projects</h2>
                 <div class="title-underline"></div>
                 <p class="projects-subtitle">A collection of work that solves real problems</p>
             </div>
@@ -191,34 +200,32 @@ e
             <div class="projects-grid">
 
                 <div class="project-card">
-                    <div class="project-icon">
-                        <span class="icon-symbol">&lt;/&gt;</span>
-                    </div>
-                    <h3 class="project-title">Semantic HTML Structure</h3>
+                    <h3 class="project-title">Travelling Agency</h3>
+
+                    <img src="/Images/JexNexa.png" alt="JetNexa">
+
                     <p class="project-summary">
-                        <strong>Problem:</strong> Many websites suffer from poor accessibility and SEO performance due to 
-                        non-semantic markup and messy document structures.
+                        <strong>Problem:</strong> Having Issues with  travelling and securing good visa.
                     </p>
                     <p class="project-solution">
-                        Built a fully accessible, SEO-optimized landing page using pure semantic HTML5 elements. 
+                        Built a fully accessible, SEO-optimized website using pure semantic HTML5 and CSS3 elements. 
                         Implemented proper heading hierarchy, ARIA labels, and structured data to ensure screen readers 
                         and search engines could navigate the content flawlessly.
                     </p>
                     <div class="project-tags">
                         <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
                         <span class="tag">Accessibility</span>
-                        <span class="tag">SEO</span>
                     </div>
                 </div>
 
                 <div class="project-card">
-                    <div class="project-icon">
-                        <span class="icon-symbol">&#9874;</span>
-                    </div>
-                    <h3 class="project-title">Responsive CSS Layout System</h3>
+                    <h3 class="project-title">Fitness Blog Site</h3>
+
+                    <img src="/Images/FitBetter.png" alt="Fitbetter">
+
                     <p class="project-summary">
-                        <strong>Problem:</strong> Creating layouts that look great on every device without relying on 
-                        heavy frameworks often leads to brittle, unmaintainable CSS.
+                        <strong>Problem:</strong> Sharing to the public health and fitness awareness.
                     </p>
                     <p class="project-solution">
                         Engineered a custom CSS Grid and Flexbox layout system from scratch. Built reusable components 
@@ -233,52 +240,45 @@ e
                 </div>
 
                 <div class="project-card">
-                    <div class="project-icon">
-                        <span class="icon-symbol">&#9889;</span>
-                    </div>
-                    <h3 class="project-title">Rapid UI Development with Tailwind</h3>
+                    <h3 class="project-title">Mama Put Online</h3>
+
+                    <img src="/Images/MamaPutOnline.png" alt="mamaput">
+
                     <p class="project-summary">
-                        <strong>Problem:</strong> Traditional CSS workflows slow down prototyping and create inconsistent 
-                        design systems across large applications.
+                        <strong>Problem:</strong> Issue of getting good and reliable meal from locals
                     </p>
                     <p class="project-solution">
-                        Developed a complete dashboard interface using Tailwind CSS utility classes. Leveraged the 
+                        Developed a complete single page website interface using Vanilla CSS utility classes. Leveraged the 
                         configuration file to build a custom design system with consistent spacing, colors, and 
                         typography — cutting development time by 60% while maintaining full design consistency.
                     </p>
                     <div class="project-tags">
                         <span class="tag">Tailwind CSS</span>
                         <span class="tag">UI Design</span>
-                        <span class="tag">Rapid Prototyping</span>
                     </div>
                 </div>
 
                 <div class="project-card">
-                    <div class="project-icon">
-                        <span class="icon-symbol">&#9851;</span>
-                    </div>
-                    <h3 class="project-title">Version Control Workflow</h3>
+                    <h3 class="project-title">The Leopard who feard the dark - Story Book Webpage</h3>
+                    
+                    <img src="/Images/Leopard.png" alt="leopard">
+
                     <p class="project-summary">
-                        <strong>Problem:</strong> Teams struggle with code conflicts, lost work, and chaotic deployment 
-                        processes when collaboration isn't properly managed.
+                        <strong>Strength:</strong> A Tale of Courage Under the Stars.
                     </p>
                     <p class="project-solution">
-                        Established a professional Git workflow with branching strategies, pull request templates, and 
-                        automated CI/CD pipelines via GitHub Actions. Implemented conventional commits and semantic 
-                        versioning to streamline team collaboration and ensure clean, traceable code history.
+                        A story that believes that every child carries a spark of courage within them—sometimes it just needs a little starlight to shine. Drawing inspiration from the rich wildlife and landscapes of Africa, he crafts tales that celebrate bravery, friendship, and the beauty of overcoming our fears. He lives with the hope that every young reader who closes this book will look at the night with wonder rather than fear
                     </p>
                     <div class="project-tags">
-                        <span class="tag">Git</span>
-                        <span class="tag">GitHub</span>
-                        <span class="tag">CI/CD</span>
+                        <span class="tag">Story</span>
                     </div>
                 </div>
 
                 <div class="project-card">
-                    <div class="project-icon">
-                        <span class="icon-symbol">&#9919;</span>
-                    </div>
-                    <h3 class="project-title">Tokenization & Web3 Integration</h3>
+                    <h3 class="project-title">Tokenization & Lemmatization</h3>
+
+                    <img src="/Images/Tokenization.png" alt="">
+                    
                     <p class="project-summary">
                         <strong>Problem:</strong> Bridging traditional web applications with blockchain technology 
                         requires secure handling of digital assets and smart contract interactions.
@@ -290,9 +290,42 @@ e
                     </p>
                     <div class="project-tags">
                         <span class="tag">Web3.js</span>
-                        <span class="tag">Ethereum</span>
                         <span class="tag">Smart Contracts</span>
                     </div>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">My eBook Publication - Beyond Sides</h3>
+
+                    <img src="/Images/Beyond sides.png" alt="">
+                    
+                    <p class="project-summary">
+                        <strong>Problem:</strong> What if the point is not to choose, but to keep choosing? What if neither choice is wrong?
+
+                        We live in a world obsessed with sides. Left or right. Truth or lie. Win or lose. But what if reality is a prism — not a coin?
+                    </p>
+                    <p class="project-solution">
+                        BEYOND SIDES is five stories. Five genres. One impossible question:
+                        A legal thriller where guilt is a virus, not a verdict
+                        A sci-fi epic where weather remembers war
+                        A political fantasy where neutrality is a lost art.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag"><a href="https://selar.com/276h2g50n5" target="_blank">Click Here to Read</a></span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Mega Chicken Brand Analysis</h3>
+
+                    <img src="/Images/Mega Chicken.png" alt="megachicken">
+                    
+                    <p class="project-summary">
+                        <strong>Problem:</strong> To discover how customers visions MegaChicken as a Brand.
+                    </p>
+                    <p class="project-solution">
+                        An analysis of 116 customer feedback comments across online channels regarding Mega Chicken operations in Lagos (Festac,
+                        Agidingbi, Ikeja, Lekki/Ajah, Ikota, VGC) reveals a predominantly positive core sentiment (52.6%) driven by high praise for
+                        culinary quality, portion sizes, menu variety, and affordability. 
+                    </p>
                 </div>
 
             </div>
@@ -302,12 +335,11 @@ e
     <!-- ============================================
          CONTACT ME SECTION
          ============================================ -->
-    <section id="contact" class="contact">
-        <div class="contact-container">
-            <div class="contact-header">
-                <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
-                <div class="title-underline"></div>
-                <p class="contact-subtitle">Let's connect and build something amazing together</p>
+    <section id="contact">
+        <div class="contact">
+            <div>
+                <h2 class="section-title">Contact Me</h2>
+                <p>Let's connect and build something amazing together</p>
             </div>
 
             <div class="contact-content">
@@ -439,7 +471,7 @@ e
                 <p class="footer-copyright">
                     &copy; 2026 <span class="highlight">Chiwetalu</span>. All rights reserved.
                 </p>
-                <p class="footer-credit">Built with passion and a lot of coffee</p>
+                <p class="footer-credit">Built with passion</p>
             </div>
         </div>
     </footer>
